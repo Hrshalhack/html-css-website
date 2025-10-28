@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intern Projects | TechBridge Software - Real-World Development Experience</title>
+  <meta name="description" content="Explore hands-on internship projects at TechBridge Software. Work on React, Node.js, Spring Boot, Python projects. Get certified and build real-world skills." />
+  <meta name="keywords" content="internship projects, software development, React, Node.js, Spring Boot, Python, tech internship" />
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="Intern Projects - TechBridge Software" />
+  <meta property="og:description" content="Work on real production-like projects and build full-stack development skills" />
+  <meta property="og:type" content="website" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>" />
+  
+  <link rel="stylesheet" href="css/styles.css" />
+  
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">TechBridge<span class="brand-accent">  </span>Software</a>
+
+      <!-- hamburger for mobile -->
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="interns.html" class="nav-link">Interns</a>
+        <a href="contact.html" class="nav-link btn-sm">Contact</a>
+        <a href="refferPage.html" class="nav-link btn-sm">Refer a Friend</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO SECTION -->
+    <section class="hero-section" aria-labelledby="projects-title">
+      <div class="hero">
+        <div class="hero-content">
+          <h1 id="projects-title">Active & Sample Projects for Interns</h1>
+          <p>Work on real production-like modules, build skills across full stack and cloud, and receive a verified internship certificate upon completion.</p>
+
+          <div class="controls">
+            <div class="search" role="search">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" aria-hidden="true" style="color: var(--muted);">
+                <path d="M21 21l-4.35-4.35M19 11a8 8 0 11-16 0 8 8 0 0116 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <input 
+                id="searchInput" 
+                type="search"
+                placeholder="Search projects, tech stack..." 
+                aria-label="Search projects"
+              />
+            </div>
+
+            <div class="filters" role="group" aria-label="Filter by technology">
+              <button class="tag active" data-filter="all">All</button>
+              <button class="tag" data-filter="react">React</button>
+              <button class="tag" data-filter="node">Node.js</button>
+              <button class="tag" data-filter="spring">Spring Boot</button>
+              <button class="tag" data-filter="python">Python</button>
+              <button class="tag" data-filter="mobile">Mobile</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT GRID -->
+    <section class="projects-section">
+      <div id="projectsGrid" class="project-list" role="list">
+        <!-- Project 1 -->
+        <article class="project" role="listitem" data-id="1" data-title="Student Portal" data-tech="react spring" data-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Student portal dashboard interface" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Student Portal</h3>
+            <div class="meta">React · Spring Boot · MySQL — Frontend pages, forms, API integration</div>
+            <div class="project-tags">
+              <span class="chip">Frontend</span>
+              <span class="chip">Backend</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Student Portal">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project" role="listitem" data-id="2" data-title="E-Commerce Demo" data-tech="node react" data-image="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="E-commerce online shopping interface" src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>E-Commerce Demo</h3>
+            <div class="meta">Node.js · React — Cart flows, checkout & unit tests</div>
+            <div class="project-tags">
+              <span class="chip">Fullstack</span>
+              <span class="chip">React</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about E-Commerce Demo">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project" role="listitem" data-id="3" data-title="Automation Scripts" data-tech="python" data-image="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Python code on laptop screen" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Automation Scripts</h3>
+            <div class="meta">Python · Bash — Import/export, cron jobs, integrations</div>
+            <div class="project-tags">
+              <span class="chip">Scripting</span>
+              <span class="chip">DevOps</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Automation Scripts">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project" role="listitem" data-id="4" data-title="Inventory Management System" data-tech="angular spring" data-image="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Inventory dashboard with analytics" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Inventory Management System</h3>
+            <div class="meta">Angular · Spring Boot — CRUD APIs, dashboard & reports</div>
+            <div class="project-tags">
+              <span class="chip">Backend</span>
+              <span class="chip">Dashboard</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Inventory Management System">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project" role="listitem" data-id="5" data-title="Chat Application" data-tech="react node websocket" data-image="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Real-time chat application interface" src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Chat Application</h3>
+            <div class="meta">React · Node.js · WebSocket — Real-time messages & notifications</div>
+            <div class="project-tags">
+              <span class="chip">Realtime</span>
+              <span class="chip">WebSocket</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Chat Application">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project" role="listitem" data-id="6" data-title="Expense Tracker (Mobile)" data-tech="react-native firebase mobile" data-image="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Mobile expense tracking app" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Expense Tracker</h3>
+            <div class="meta">React Native · Firebase — Mobile UI, analytics & charts</div>
+            <div class="project-tags">
+              <span class="chip">Mobile</span>
+              <span class="chip">Analytics</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Expense Tracker">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 7 -->
+        <article class="project" role="listitem" data-id="7" data-title="Weather Dashboard" data-tech="vue node" data-image="https://images.unsplash.com/photo-1592210454359-9043f067919b?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Weather dashboard application" src="https://images.unsplash.com/photo-1592210454359-9043f067919b?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Weather Dashboard</h3>
+            <div class="meta">Vue.js · Node.js — Public APIs, dynamic UI</div>
+            <div class="project-tags">
+              <span class="chip">API</span>
+              <span class="chip">Vue</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Weather Dashboard">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 8 -->
+        <article class="project" role="listitem" data-id="8" data-title="Portfolio Website Builder" data-tech="react node mongodb" data-image="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&q=80">
+          <img loading="lazy" alt="Portfolio website builder interface" src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80" width="800" height="533" />
+          <div class="project-body">
+            <h3>Portfolio Website Builder</h3>
+            <div class="meta">React · Node.js · MongoDB — Templates, auth & deployment scripts</div>
+            <div class="project-tags">
+              <span class="chip">SaaS</span>
+              <span class="chip">Auth</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-read" aria-label="Read more about Portfolio Website Builder">Read More</button>
+              <a class="btn outline" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Stats & Testimonials -->
+      <section class="project-achievements" aria-label="Achievements and testimonials" style="margin-top: 48px;">
+        <div class="stats">
+          <div class="stat">
+            <div class="muted">Projects Completed</div>
+            <strong>50+</strong>
+            <div class="small">Across multiple tech stacks</div>
+          </div>
+          <div class="stat">
+            <div class="muted">Avg Intern Rating</div>
+            <strong>4.9/5</strong>
+            <div class="small">Feedback from past interns</div>
+          </div>
+          <div class="stat">
+            <div class="muted">Mentor Hours</div>
+            <strong>150+</strong>
+            <div class="small">Live guidance & code reviews</div>
+          </div>
+        </div>
+
+        <div class="testimonials">
+          <strong>What Interns Say</strong>
+          <blockquote>
+            "Working with TechBridge gave me real-world experience — I shipped features, learned backend APIs, and received timely mentorship."
+          </blockquote>
+          <div style="font-weight:600; color: var(--accent-2); margin-top:12px">
+            — Sneha P., Frontend Intern
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta-section" style="margin-top: 48px;">
+        <h2>Join Our Internship Program</h2>
+        <p class="lead">Work on real projects under expert guidance and get certified. Apply to start your learning journey today.</p>
+        <a class="btn" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">
+          Apply Now
+        </a>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="yr"></span> TechBridge Software</div>
+      <div class="small">Email: <a href="mailto:info@techbridge.example">info@techbridge.example</a> · Registered: Udyam/XXXXX</div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">Project Details</h3>
+        <button class="close-btn" id="modalClose" aria-label="Close dialog">✕</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImage" alt="" src="" />
+        <div class="modal-content">
+          <p id="modalMeta" style="color: var(--muted); margin-top:0"></p>
+          <h4>What You'll Do</h4>
+          <ul id="modalTasks"></ul>
+          <h4>Tech Stack</h4>
+          <p id="modalTech" style="margin-top:8px; font-weight:600; color: var(--accent);"></p>
+
+          <div class="modal-actions">
+            <a class="btn" id="modalApply" href="https://forms.gle/tCQvFFm7NbiK2STf9" target="_blank" rel="noopener noreferrer">Join Project</a>
+            <button class="btn outline" id="modalClose2">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    /* Projects Page Specific Styles */
+    
+    .hero {
+      padding: 56px 0;
+      margin-bottom: 24px;
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: min(100%, 300px);
+    }
+    
+    .hero h1 { 
+      font-size: 38px;
+      margin: 0 0 12px;
+      color: #07214a;
+      line-height: 1.2;
+    }
+    
+    .hero p { 
+      margin: 0 0 20px; 
+      color: var(--muted); 
+      line-height: 1.6; 
+      font-size: 1.03rem; 
+    }
+
+    .controls { 
+      display: flex; 
+      gap: 12px; 
+      align-items: center; 
+      flex-wrap: wrap; 
+      margin-top: 24px;
+    }
+    
+    .search {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      background: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(11,78,215,0.06);
+      flex: 1;
+      min-width: 220px;
+      max-width: 520px;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+    
+    .search:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(11, 99, 255, 0.1);
+    }
+    
+    .search input { 
+      border: 0; 
+      outline: none; 
+      font-size: 0.95rem; 
+      width: 100%;
+      background: transparent;
+      color: #111;
+    }
+    
+    .search input::placeholder {
+      color: var(--muted);
+    }
+    
+    .filters { 
+      display: flex; 
+      gap: 8px; 
+      flex-wrap: wrap; 
+    }
+    
+    .tag {
+      background: #eef3ff;
+      color: var(--accent);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    
+    .tag:hover {
+      background: #dce7ff;
+      transform: translateY(-1px);
+    }
+    
+    .tag.active { 
+      background: var(--accent); 
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .project-list { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+      gap: 24px; 
+      margin-top: 28px; 
+    }
+    
+    .project {
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(11,78,215,0.06);
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      border: 1px solid rgba(11, 99, 255, 0.05);
+    }
+    
+    .project:hover { 
+      transform: translateY(-8px);
+      box-shadow: 0 14px 40px rgba(11,78,215,0.10);
+      border-color: var(--accent);
+    }
+    
+    .project img { 
+      width: 100%; 
+      height: 200px; 
+      object-fit: cover; 
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    
+    .project:hover img {
+      transform: scale(1.05);
+    }
+    
+    .project-body { 
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .project h3 { 
+      margin: 0 0 10px; 
+      font-size: 1.15rem;
+      line-height: 1.4;
+      font-weight: 700;
+      color: #07214a;
+    }
+    
+    .meta { 
+      font-size: 0.9rem; 
+      color: var(--muted); 
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+    
+    .project-tags { 
+      display: flex; 
+      gap: 8px; 
+      flex-wrap: wrap; 
+      margin-bottom: 16px; 
+    }
+    
+    .chip { 
+      background: #f3f6ff; 
+      color: #0b57d0; 
+      padding: 6px 12px; 
+      border-radius: 8px; 
+      font-size: 0.82rem;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    
+    .project-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: auto;
+      flex-wrap: wrap;
+    }
+
+    .btn-read {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-read:hover {
+      background: #084fc1;
+      transform: translateY(-2px);
+    }
+
+    .project-achievements { 
+      display: flex; 
+      gap: 24px; 
+      align-items: stretch; 
+      flex-wrap: wrap; 
+    }
+    
+    .stats { 
+      display: flex; 
+      gap: 20px; 
+      flex: 1; 
+      min-width: min(100%, 300px);
+      flex-wrap: wrap; 
+    }
+    
+    .stat { 
+      background: linear-gradient(180deg, #fff, #fbfdff); 
+      padding: 24px; 
+      border-radius: 14px; 
+      box-shadow: 0 6px 20px rgba(11,78,215,0.06); 
+      text-align: center; 
+      flex: 1;
+      min-width: 150px;
+      border: 1px solid rgba(11, 99, 255, 0.05);
+      transition: all 0.25s ease;
+    }
+    
+    .stat:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 40px rgba(11,78,215,0.10);
+    }
+    
+    .stat strong { 
+      display: block; 
+      font-size: 1.8rem; 
+      color: var(--accent);
+      margin: 8px 0;
+      font-weight: 800;
+    }
+    
+    .stat .muted{
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    
+    .testimonials { 
+      flex: 1; 
+      min-width: min(100%, 300px);
+      background: linear-gradient(180deg, #fff, #fbfdff); 
+      padding: 24px; 
+      border-radius: 14px; 
+      box-shadow: 0 6px 20px rgba(11,78,215,0.06);
+      border: 1px solid rgba(11, 99, 255, 0.05);
+    }
+    
+    .testimonials strong {
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 12px;
+      color: var(--accent-2);
+    }
+    
+    .testimonials blockquote {
+      margin: 12px 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.7;
+      font-style: italic;
+    }
+
+    .cta-section { 
+      text-align: center; 
+      padding: 40px 24px; 
+      background: linear-gradient(135deg, #eef6ff, #fff); 
+      border-radius: 16px;
+      border: 2px solid rgba(11, 99, 255, 0.1);
+    }
+    
+    .cta-section h2 {
+      font-size: 2rem;
+      margin: 0 0 12px;
+      font-weight: 800;
+      color: var(--accent-2);
+    }
+    
+    .cta-section .lead { 
+      color: var(--muted); 
+      margin: 0 auto 24px;
+      font-size: 1.05rem;
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .modal-backdrop { 
+      position: fixed; 
+      inset: 0; 
+      background: rgba(7, 10, 25, 0.7); 
+      display: none; 
+      align-items: center; 
+      justify-content: center; 
+      z-index: 80;
+      padding: 20px;
+    }
+    
+    .modal { 
+      background: var(--card); 
+      width: 100%; 
+      max-width: 850px; 
+      border-radius: 16px; 
+      box-shadow: 0 30px 80px rgba(7, 12, 30, 0.6); 
+      overflow: hidden;
+      max-height: 90vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .modal-header { 
+      padding: 20px 24px; 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      border-bottom: 2px solid #eef2ff;
+      position: sticky;
+      top: 0;
+      background: var(--card);
+      z-index: 10;
+    }
+    
+    .modal-header h3 {
+      font-size: 1.4rem;
+      margin: 0;
+      padding-right: 16px;
+      font-weight: 700;
+    }
+    
+    .modal-body { 
+      padding: 24px; 
+      display: flex; 
+      gap: 24px; 
+      flex-wrap: wrap; 
+    }
+    
+    .modal-body img { 
+      width: 100%;
+      max-width: 320px; 
+      height: auto; 
+      border-radius: 12px; 
+      object-fit: cover;
+      box-shadow: 0 6px 20px rgba(11,78,215,0.06);
+    }
+    
+    .modal-content { 
+      flex: 1;
+      min-width: min(100%, 260px);
+    }
+    
+    .modal-content h4 {
+      margin: 20px 0 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    
+    .modal-content ul {
+      padding-left: 24px;
+      margin: 12px 0;
+    }
+    
+    .modal-content li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    
+    .modal-actions {
+      margin-top: 24px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    
+    .close-btn { 
+      background: transparent; 
+      border: 0; 
+      font-size: 1.5rem; 
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 8px;
+      color: var(--muted);
+      transition: all 0.2s ease;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    
+    .close-btn:hover {
+      background: #eef3ff;
+      color: var(--accent);
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        padding: 36px 0;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .controls {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .search {
+        max-width: 100%;
+      }
+
+      .project-list { 
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .project img {
+        height: 180px;
+      }
+
+      .project-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .project-actions .btn-read,
+      .project-actions .btn {
+        width: 100%;
+      }
+
+      .project-achievements {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .stats {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .modal-body { 
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      .modal-body img { 
+        max-width: 100%;
+      }
+
+      .modal-actions {
+        flex-direction: column;
+      }
+
+      .modal-actions .btn {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero h1 {
+        font-size: 22px;
+      }
+
+      .btn-read {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+      }
+    }
+  </style>
+
+  <script>
+    // set year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // mobile nav toggle
+    (function () {
+      const btn = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('main-nav');
+
+      if (!btn || !nav) return;
+
+      btn.addEventListener('click', function () {
+        const expanded = this.getAttribute('aria-expanded') === 'true' || false;
+        this.setAttribute('aria-expanded', !expanded);
+        nav.classList.toggle('open');
+      });
+
+      // close nav when clicking outside on small screens
+      document.addEventListener('click', (e) => {
+        if (!nav.contains(e.target) && !btn.contains(e.target) && nav.classList.contains('open')) {
+          nav.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+
+    // Search & Filter Functionality
+    (function() {
+      const grid = document.getElementById('projectsGrid');
+      const cards = Array.from(grid.querySelectorAll('.project'));
+      const searchInput = document.getElementById('searchInput');
+      const tags = Array.from(document.querySelectorAll('.tag'));
+
+      function filterProjects() {
+        const query = searchInput.value.trim().toLowerCase();
+        const activeTag = tags.find(t => t.classList.contains('active'))?.dataset.filter || 'all';
+
+        cards.forEach(card => {
+          const title = card.dataset.title.toLowerCase();
+          const tech = (card.dataset.tech || '').toLowerCase();
+          const meta = card.querySelector('.meta')?.textContent.toLowerCase() || '';
+          const searchText = `${title} ${tech} ${meta}`;
+
+          const matchesQuery = !query || searchText.includes(query);
+          const matchesTag = activeTag === 'all' || tech.includes(activeTag);
+          const isVisible = matchesQuery && matchesTag;
+
+          card.style.display = isVisible ? '' : 'none';
+        });
+      }
+
+      searchInput.addEventListener('input', filterProjects);
+
+      tags.forEach(tag => {
+        tag.addEventListener('click', () => {
+          tags.forEach(t => t.classList.remove('active'));
+          tag.classList.add('active');
+          filterProjects();
+        });
+      });
+
+      // Keyboard shortcut: Press '/' to focus search
+      document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement !== searchInput) {
+          e.preventDefault();
+          searchInput.focus();
+        }
+      });
+    })();
+
+    // Modal Functionality
+    (function() {
+      const readBtns = Array.from(document.querySelectorAll('.btn-read'));
+      const modalBackdrop = document.getElementById('modalBackdrop');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalImage = document.getElementById('modalImage');
+      const modalMeta = document.getElementById('modalMeta');
+      const modalTech = document.getElementById('modalTech');
+      const modalTasks = document.getElementById('modalTasks');
+      const modalClose = document.getElementById('modalClose');
+      const modalClose2 = document.getElementById('modalClose2');
+
+      function openModal(card) {
+        const title = card.dataset.title || card.querySelector('h3')?.textContent || 'Project';
+        const image = card.dataset.image || card.querySelector('img')?.src || '';
+        const metaText = card.querySelector('.meta')?.textContent || '';
+        const tech = card.dataset.tech || '';
+        
+        const sampleTasks = [
+          'Implement responsive UI components for core application screens',
+          'Connect frontend to RESTful APIs and handle data flow',
+          'Write comprehensive unit tests and documentation',
+          'Participate in code reviews and team collaboration'
+        ];
+
+        modalTitle.textContent = title;
+        modalImage.src = image;
+        modalImage.alt = `${title} project screenshot`;
+        modalMeta.textContent = metaText;
+        modalTech.textContent = tech.split(' ').map(t => t.toUpperCase()).join(' • ');
+        
+        modalTasks.innerHTML = '';
+        sampleTasks.forEach(task => {
+          const li = document.createElement('li');
+          li.textContent = task;
+          modalTasks.appendChild(li);
+        });
+
+        modalBackdrop.style.display = 'flex';
+        modalBackdrop.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        
+        setTimeout(() => modalClose.focus(), 100);
+      }
+
+      function closeModal() {
+        modalBackdrop.style.display = 'none';
+        modalBackdrop.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      readBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.project');
+          if (card) openModal(card);
+        });
+      });
+
+      modalClose.addEventListener('click', closeModal);
+      modalClose2.addEventListener('click', closeModal);
+      
+      modalBackdrop.addEventListener('click', (e) => {
+        if (e.target === modalBackdrop) closeModal();
+      });
+      
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalBackdrop.style.display === 'flex') {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
